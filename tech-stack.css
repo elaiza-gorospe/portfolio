@@ -371,12 +371,15 @@ a {
 
 .certificate-image {
     position: relative;
-    width: 100%;
-    aspect-ratio: 1.45 / 1;
+    width: 80%;
+    height: 350px;
+    background: #eae7e4;
+    border: 1px solid #d5d0cb;
+    border-radius: 18px;
     overflow: hidden;
-    background: #eae7e3;
-    border: 1px solid var(--line);
-    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .certificate-placeholder {
@@ -425,7 +428,7 @@ a {
     justify-content: space-between;
     align-items: flex-start;
     gap: 12px;
-    padding: 15px 2px;
+    padding: 15 stpx 2px;
 }
 
 .certificate-info h3 {
